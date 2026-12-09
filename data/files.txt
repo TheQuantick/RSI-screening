@@ -1,0 +1,33 @@
+AUDUSD_5 Mins_Ask_2014.09.01_2026.09.01.parquet
+AUDUSD_5 Mins_Bid_2014.09.01_2026.09.01.parquet
+AUDUSD_Hourly_Ask_2014.09.01_2026.09.01.parquet
+AUDUSD_Hourly_Bid_2014.09.01_2026.09.01.parquet
+EURGBP_5 Mins_Ask_2014.09.01_2026.09.01.parquet
+EURGBP_5 Mins_Bid_2014.09.01_2026.09.01.parquet
+EURGBP_Hourly_Ask_2014.09.01_2026.09.01.parquet
+EURGBP_Hourly_Bid_2014.09.01_2026.09.01.parquet
+EURUSD_5 Mins_Ask_2014.09.01_2026.09.01.parquet
+EURUSD_5 Mins_Bid_2014.09.01_2026.09.01.parquet
+EURUSD_Hourly_Ask_2014.09.01_2026.09.01.parquet
+EURUSD_Hourly_Bid_2014.09.01_2026.09.01.parquet
+GBPUSD_5 Mins_Ask_2014.09.01_2026.09.01.parquet
+GBPUSD_5 Mins_Bid_2014.09.01_2026.09.01.parquet
+GBPUSD_Hourly_Ask_2014.09.01_2026.09.01.parquet
+GBPUSD_Hourly_Bid_2014.09.01_2026.09.01.parquet
+NZDUSD_5 Mins_Ask_2014.09.01_2026.09.01.parquet
+NZDUSD_5 Mins_Bid_2014.09.01_2026.09.01.parquet
+NZDUSD_Hourly_Ask_2014.09.01_2026.09.01.parquet
+NZDUSD_Hourly_Bid_2014.09.01_2026.09.01.parquet
+USDCAD_5 Mins_Ask_2014.09.01_2026.09.01.parquet
+USDCAD_5 Mins_Bid_2014.09.01_2026.09.01.parquet
+USDCAD_Hourly_Ask_2014.09.01_2026.09.01.parquet
+USDCAD_Hourly_Bid_2014.09.01_2026.09.01.parquet
+USDCHF_5 Mins_Ask_2014.09.01_2026.09.01.parquet
+USDCHF_5 Mins_Bid_2014.09.01_2026.09.01.parquet
+USDCHF_Hourly_Ask_2014.09.01_2026.09.01.parquet
+USDCHF_Hourly_Bid_2014.09.01_2026.09.01.parquet
+USDJPY_5 Mins_Ask_2014.09.01_2026.09.01.parquet
+USDJPY_5 Mins_Bid_2014.09.01_2026.09.01.parquet
+USDJPY_Hourly_Ask_2014.09.01_2026.09.01.parquet
+USDJPY_Hourly_Bid_2014.09.01_2026.09.01.parquet
+files.txt
